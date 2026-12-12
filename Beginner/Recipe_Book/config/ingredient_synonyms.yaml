@@ -1,0 +1,20 @@
+# Ingredient synonym map (FR-5). Keys are variant names, values are the canonical name.
+# Matching is case-insensitive and ignores extra spaces. Plurals that are not listed here
+# are singularized automatically (see recipe_rag/ingest/normalize.py).
+
+tomatoes: tomato
+cherry tomatoes: tomato
+scallion: green onion
+scallions: green onion
+spring onion: green onion
+spring onions: green onion
+chickpeas: chickpea
+garbanzo bean: chickpea
+garbanzo beans: chickpea
+all-purpose flour: flour
+plain flour: flour
+frozen peas: pea
+extra virgin olive oil: olive oil
+courgette: zucchini
+aubergine: eggplant
+capsicum: bell pepper

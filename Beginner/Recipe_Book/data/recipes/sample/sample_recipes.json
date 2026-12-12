@@ -1,0 +1,521 @@
+[
+  {
+    "id": "rcp_0001",
+    "title": "Lemon Garlic Chicken with Rice",
+    "cuisine": "mediterranean",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "ingredients": [
+      {"raw": "2 chicken thighs, bone-in", "name": "chicken thigh", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1 cup jasmine rice", "name": "rice", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 lemon, zested and juiced", "name": "lemon", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "3 cloves garlic, minced", "name": "garlic", "quantity": 3, "unit": "clove", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "fresh parsley to garnish", "name": "parsley", "quantity": null, "unit": null, "optional": true}
+    ],
+    "dietary_tags": ["gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Season the chicken with salt, pepper, lemon zest and garlic. Sear skin-side down in olive oil for 5 minutes.",
+      "Flip, add lemon juice and 1 1/2 cups water, cover and simmer 20 minutes while the rice cooks alongside.",
+      "Serve chicken over rice with pan juices and parsley."
+    ],
+    "tags": ["one-pan", "weeknight"]
+  },
+  {
+    "id": "rcp_0002",
+    "title": "Chickpea and Spinach Curry",
+    "cuisine": "indian",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "ingredients": [
+      {"raw": "2 cans chickpeas, drained", "name": "chickpea", "quantity": 2, "unit": "can", "optional": false},
+      {"raw": "200 g fresh spinach", "name": "spinach", "quantity": 200, "unit": "g", "optional": false},
+      {"raw": "1 onion, diced", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 tomatoes, chopped", "name": "tomato", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "2 cloves garlic", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "1 tsp ginger, grated", "name": "ginger", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "2 tsp curry powder", "name": "curry powder", "quantity": 2, "unit": "tsp", "optional": false},
+      {"raw": "1 cup vegetable stock", "name": "vegetable stock", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 tbsp vegetable oil", "name": "vegetable oil", "quantity": 1, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Fry the onion in oil until soft, about 5 minutes. Add garlic, ginger and curry powder and stir for 1 minute.",
+      "Add tomatoes, chickpeas and stock. Simmer 10 minutes.",
+      "Stir in spinach until wilted and season with salt."
+    ],
+    "tags": ["one-pot", "budget"]
+  },
+  {
+    "id": "rcp_0003",
+    "title": "Vegetable Fried Rice",
+    "cuisine": "chinese",
+    "meal_type": "dinner",
+    "servings": 3,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "ingredients": [
+      {"raw": "3 cups cooked day-old rice", "name": "rice", "quantity": 3, "unit": "cup", "optional": false},
+      {"raw": "2 eggs, beaten", "name": "egg", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1 carrot, diced", "name": "carrot", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1/2 cup frozen peas", "name": "pea", "quantity": 0.5, "unit": "cup", "optional": false},
+      {"raw": "2 green onions, sliced", "name": "green onion", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "2 tbsp soy sauce", "name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 tbsp vegetable oil", "name": "vegetable oil", "quantity": 1, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "dairy-free", "nut-free"],
+    "allergen_tags": ["egg", "soy", "wheat"],
+    "instructions": [
+      "Scramble the eggs in hot oil and set aside.",
+      "Stir-fry carrot and peas for 3 minutes, then add the rice and break up any clumps.",
+      "Return the eggs, add soy sauce and green onions, and toss for 2 minutes."
+    ],
+    "tags": ["leftovers", "weeknight"]
+  },
+  {
+    "id": "rcp_0004",
+    "title": "Roasted Chickpea Salad",
+    "cuisine": "mediterranean",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "ingredients": [
+      {"raw": "1 can chickpeas, drained and dried", "name": "chickpea", "quantity": 1, "unit": "can", "optional": false},
+      {"raw": "1 cucumber, diced", "name": "cucumber", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 tomatoes, diced", "name": "tomato", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1/4 red onion, thinly sliced", "name": "red onion", "quantity": 0.25, "unit": "piece", "optional": false},
+      {"raw": "1 lemon, juiced", "name": "lemon", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "50 g feta, crumbled", "name": "feta", "quantity": 50, "unit": "g", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "gluten-free", "nut-free", "egg-free"],
+    "allergen_tags": ["milk"],
+    "instructions": [
+      "Toss chickpeas with 1 tbsp oil and roast at 220 C for 25 minutes until crisp.",
+      "Combine cucumber, tomato and red onion in a bowl.",
+      "Add roasted chickpeas, lemon juice, remaining oil and feta. Toss and serve."
+    ],
+    "tags": ["salad", "make-ahead"]
+  },
+  {
+    "id": "rcp_0005",
+    "title": "Classic Buttermilk Pancakes",
+    "cuisine": "american",
+    "meal_type": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "ingredients": [
+      {"raw": "1 1/2 cups all-purpose flour", "name": "flour", "quantity": 1.5, "unit": "cup", "optional": false},
+      {"raw": "1 cup milk", "name": "milk", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 egg", "name": "egg", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 tbsp melted butter", "name": "butter", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "2 tbsp sugar", "name": "sugar", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "2 tsp baking powder", "name": "baking powder", "quantity": 2, "unit": "tsp", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "nut-free"],
+    "allergen_tags": ["wheat", "milk", "egg"],
+    "instructions": [
+      "Whisk flour, sugar and baking powder together. In another bowl, whisk milk, egg and melted butter.",
+      "Combine the wet and dry ingredients until just mixed; a few lumps are fine.",
+      "Cook 1/4 cup portions on a buttered pan until bubbles form, flip and cook 1 minute more."
+    ],
+    "tags": ["breakfast", "kid-friendly"]
+  },
+  {
+    "id": "rcp_0006",
+    "title": "Beef and Broccoli Stir-Fry",
+    "cuisine": "chinese",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "ingredients": [
+      {"raw": "500 g beef sirloin, thinly sliced", "name": "beef", "quantity": 500, "unit": "g", "optional": false},
+      {"raw": "300 g broccoli florets", "name": "broccoli", "quantity": 300, "unit": "g", "optional": false},
+      {"raw": "3 tbsp soy sauce", "name": "soy sauce", "quantity": 3, "unit": "tbsp", "optional": false},
+      {"raw": "2 cloves garlic, minced", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "1 tsp ginger, grated", "name": "ginger", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "1 tbsp cornstarch", "name": "cornstarch", "quantity": 1, "unit": "tbsp", "optional": false},
+      {"raw": "1 tbsp brown sugar", "name": "brown sugar", "quantity": 1, "unit": "tbsp", "optional": false},
+      {"raw": "2 tbsp vegetable oil", "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": ["soy", "wheat"],
+    "instructions": [
+      "Toss beef with cornstarch and half the soy sauce. Rest 10 minutes.",
+      "Sear beef in hot oil in batches; set aside.",
+      "Stir-fry broccoli, garlic and ginger with a splash of water until tender-crisp. Return beef, add remaining soy sauce and sugar, and toss."
+    ],
+    "tags": ["high-protein", "weeknight"]
+  },
+  {
+    "id": "rcp_0021",
+    "title": "Chicken Karahi",
+    "cuisine": "pakistani",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "ingredients": [
+      {"raw": "500 g chicken thighs, bone-in", "name": "chicken thigh", "quantity": 500, "unit": "g", "optional": false},
+      {"raw": "3 tomatoes, chopped", "name": "tomato", "quantity": 3, "unit": "piece", "optional": false},
+      {"raw": "1 onion, sliced", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 tbsp ginger, grated", "name": "ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+      {"raw": "4 cloves garlic, minced", "name": "garlic", "quantity": 4, "unit": "clove", "optional": false},
+      {"raw": "2 green chilies, slit", "name": "green chili", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1 tsp cumin seeds", "name": "cumin seed", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "1 tsp garam masala", "name": "garam masala", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "4 tbsp vegetable oil", "name": "vegetable oil", "quantity": 4, "unit": "tbsp", "optional": false},
+      {"raw": "fresh coriander to garnish", "name": "coriander", "quantity": null, "unit": null, "optional": true}
+    ],
+    "dietary_tags": ["gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Heat the oil, fry the sliced onion until golden, then add ginger, garlic and cumin seeds for 1 minute.",
+      "Add the chicken and sear for 5 minutes. Add tomatoes and green chilies, cover and cook 20 minutes until the chicken is tender.",
+      "Stir in garam masala, cook uncovered for 5 minutes until the oil separates, and garnish with coriander."
+    ],
+    "tags": ["one-pot", "special-occasion"]
+  },
+  {
+    "id": "rcp_0008",
+    "title": "Peanut Noodles",
+    "cuisine": "thai-inspired",
+    "meal_type": "lunch",
+    "servings": 3,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "ingredients": [
+      {"raw": "250 g spaghetti or wheat noodles", "name": "noodles", "quantity": 250, "unit": "g", "optional": false},
+      {"raw": "1/3 cup peanut butter", "name": "peanut butter", "quantity": 0.33, "unit": "cup", "optional": false},
+      {"raw": "2 tbsp soy sauce", "name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 lime, juiced", "name": "lime", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 clove garlic, minced", "name": "garlic", "quantity": 1, "unit": "clove", "optional": false},
+      {"raw": "1 carrot, julienned", "name": "carrot", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 green onions, sliced", "name": "green onion", "quantity": 2, "unit": "piece", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "dairy-free", "egg-free"],
+    "allergen_tags": ["peanut", "wheat", "soy"],
+    "instructions": [
+      "Cook noodles according to the package and drain, reserving 1/4 cup water.",
+      "Whisk peanut butter, soy sauce, lime juice, garlic and reserved water into a sauce.",
+      "Toss noodles with sauce, carrot and green onions."
+    ],
+    "tags": ["no-cook-sauce", "quick"]
+  },
+  {
+    "id": "rcp_0009",
+    "title": "Banana Oat Breakfast Smoothie",
+    "cuisine": "american",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "ingredients": [
+      {"raw": "2 ripe bananas", "name": "banana", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1/2 cup rolled oats", "name": "rolled oats", "quantity": 0.5, "unit": "cup", "optional": false},
+      {"raw": "2 cups oat milk", "name": "oat milk", "quantity": 2, "unit": "cup", "optional": false},
+      {"raw": "1/2 tsp cinnamon", "name": "cinnamon", "quantity": 0.5, "unit": "tsp", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Add all ingredients to a blender.",
+      "Blend 60 seconds until smooth. Add more oat milk to thin if needed."
+    ],
+    "tags": ["no-cook", "make-ahead"]
+  },
+  {
+    "id": "rcp_0023",
+    "title": "Turkish Red Lentil Soup",
+    "cuisine": "turkish",
+    "meal_type": "lunch",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "ingredients": [
+      {"raw": "1 cup red lentils, rinsed", "name": "red lentil", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 onion, diced", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 carrot, diced", "name": "carrot", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 tomato, chopped", "name": "tomato", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 cloves garlic", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "1 tsp cumin seeds", "name": "cumin seed", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "1 litre vegetable stock", "name": "vegetable stock", "quantity": 1, "unit": "litre", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 lemon, juiced", "name": "lemon", "quantity": 1, "unit": "piece", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Soften onion and carrot in olive oil for 6 minutes. Add garlic and cumin for 1 minute.",
+      "Add lentils, tomato and stock. Simmer 20 minutes until the lentils break down.",
+      "Blend until smooth if you like, stir in lemon juice and season before serving."
+    ],
+    "tags": ["batch-cook", "budget"]
+  },
+  {
+    "id": "rcp_0011",
+    "title": "Vegan Black Bean Burgers",
+    "cuisine": "american",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "ingredients": [
+      {"raw": "2 cans black beans, drained and mashed", "name": "black bean", "quantity": 2, "unit": "can", "optional": false},
+      {"raw": "1 cup rolled oats", "name": "rolled oats", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 small onion, grated", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 cloves garlic, minced", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "1 tsp cumin", "name": "cumin", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Combine beans, oats, onion, garlic and cumin. Mash until mostly cohesive and shape into 4 patties.",
+      "Chill 15 minutes so they hold together.",
+      "Pan-fry in oil 4 minutes per side until crisp."
+    ],
+    "tags": ["plant-based", "burger"]
+  },
+  {
+    "id": "rcp_0012",
+    "title": "Caprese Salad",
+    "cuisine": "italian",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "ingredients": [
+      {"raw": "3 large tomatoes, sliced", "name": "tomato", "quantity": 3, "unit": "piece", "optional": false},
+      {"raw": "200 g fresh mozzarella, sliced", "name": "mozzarella", "quantity": 200, "unit": "g", "optional": false},
+      {"raw": "1 handful fresh basil", "name": "basil", "quantity": null, "unit": "handful", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 tbsp balsamic vinegar", "name": "balsamic vinegar", "quantity": 1, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "gluten-free", "nut-free", "egg-free"],
+    "allergen_tags": ["milk"],
+    "instructions": [
+      "Arrange tomato and mozzarella slices alternately on a plate.",
+      "Tuck basil leaves between the slices.",
+      "Drizzle with olive oil and balsamic vinegar and season with salt."
+    ],
+    "tags": ["no-cook", "summer"]
+  },
+  {
+    "id": "rcp_0013",
+    "title": "Garlic Herb Salmon with Asparagus",
+    "cuisine": "mediterranean",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "ingredients": [
+      {"raw": "2 salmon fillets (150 g each)", "name": "salmon", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "250 g asparagus, trimmed", "name": "asparagus", "quantity": 250, "unit": "g", "optional": false},
+      {"raw": "1 lemon, sliced", "name": "lemon", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 cloves garlic, minced", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "2 tbsp olive oil", "name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 tsp dried dill", "name": "dill", "quantity": 1, "unit": "tsp", "optional": false}
+    ],
+    "dietary_tags": ["gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": ["fish"],
+    "instructions": [
+      "Heat oven to 200 C. Place salmon and asparagus on a tray, drizzle with oil, and top with garlic, dill and lemon slices.",
+      "Roast 12 to 15 minutes until salmon flakes easily.",
+      "Serve with a squeeze of lemon."
+    ],
+    "tags": ["sheet-pan", "high-protein"]
+  },
+  {
+    "id": "rcp_0022",
+    "title": "Aloo Gobi",
+    "cuisine": "pakistani",
+    "meal_type": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "ingredients": [
+      {"raw": "3 potatoes, cubed", "name": "potato", "quantity": 3, "unit": "piece", "optional": false},
+      {"raw": "1 small cauliflower, cut into florets", "name": "cauliflower", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 onion, diced", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "2 tomatoes, chopped", "name": "tomato", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1 tbsp ginger, grated", "name": "ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+      {"raw": "2 cloves garlic, minced", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "1 tsp cumin seeds", "name": "cumin seed", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "1/2 tsp turmeric", "name": "turmeric", "quantity": 0.5, "unit": "tsp", "optional": false},
+      {"raw": "1 tsp ground coriander", "name": "coriander", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "3 tbsp vegetable oil", "name": "vegetable oil", "quantity": 3, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free", "egg-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Heat the oil, fry the cumin seeds for 30 seconds, then add onion, ginger and garlic and cook 5 minutes.",
+      "Add turmeric, ground coriander, tomatoes, potatoes and cauliflower. Stir well, cover and cook 15 minutes, stirring now and then.",
+      "Cook uncovered until the potatoes are tender and the vegetables are dry, then serve."
+    ],
+    "tags": ["one-pan", "vegan"]
+  },
+  {
+    "id": "rcp_0015",
+    "title": "Tomato Basil Pasta",
+    "cuisine": "italian",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "ingredients": [
+      {"raw": "400 g pasta", "name": "pasta", "quantity": 400, "unit": "g", "optional": false},
+      {"raw": "1 can crushed tomatoes", "name": "tomato", "quantity": 1, "unit": "can", "optional": false},
+      {"raw": "3 cloves garlic, sliced", "name": "garlic", "quantity": 3, "unit": "clove", "optional": false},
+      {"raw": "1 handful fresh basil", "name": "basil", "quantity": null, "unit": "handful", "optional": false},
+      {"raw": "3 tbsp olive oil", "name": "olive oil", "quantity": 3, "unit": "tbsp", "optional": false},
+      {"raw": "50 g parmesan, grated", "name": "parmesan", "quantity": 50, "unit": "g", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "nut-free", "egg-free"],
+    "allergen_tags": ["wheat", "milk"],
+    "instructions": [
+      "Cook pasta in salted water until al dente. Reserve 1/2 cup cooking water.",
+      "Fry garlic in oil for 1 minute, add tomatoes and simmer 10 minutes.",
+      "Toss pasta with sauce, basil, parmesan and a splash of cooking water."
+    ],
+    "tags": ["pantry", "weeknight"]
+  },
+  {
+    "id": "rcp_0016",
+    "title": "Almond-Crusted Tilapia",
+    "cuisine": "american",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "ingredients": [
+      {"raw": "2 tilapia fillets", "name": "tilapia", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1/2 cup ground almonds", "name": "almond", "quantity": 0.5, "unit": "cup", "optional": false},
+      {"raw": "1 egg, beaten", "name": "egg", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 lemon, juiced", "name": "lemon", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 tbsp butter", "name": "butter", "quantity": 1, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["gluten-free"],
+    "allergen_tags": ["fish", "tree-nut", "egg", "milk"],
+    "instructions": [
+      "Dip fillets in beaten egg, then press into ground almonds.",
+      "Pan-fry in butter 4 minutes per side until golden and cooked through.",
+      "Finish with lemon juice."
+    ],
+    "tags": ["crispy", "quick"]
+  },
+  {
+    "id": "rcp_0017",
+    "title": "Quinoa-Stuffed Bell Peppers",
+    "cuisine": "mediterranean",
+    "meal_type": "dinner",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "ingredients": [
+      {"raw": "4 bell peppers, halved", "name": "bell pepper", "quantity": 4, "unit": "piece", "optional": false},
+      {"raw": "1 cup dry quinoa", "name": "quinoa", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "1 can black beans, drained", "name": "black bean", "quantity": 1, "unit": "can", "optional": false},
+      {"raw": "1 can chopped tomatoes", "name": "tomato", "quantity": 1, "unit": "can", "optional": false},
+      {"raw": "1 onion, diced", "name": "onion", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 tsp cumin", "name": "cumin", "quantity": 1, "unit": "tsp", "optional": false},
+      {"raw": "80 g feta, crumbled", "name": "feta", "quantity": 80, "unit": "g", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "gluten-free", "nut-free", "egg-free"],
+    "allergen_tags": ["milk"],
+    "instructions": [
+      "Cook quinoa in 2 cups water for 15 minutes and fluff.",
+      "Mix quinoa with beans, tomatoes, onion, cumin and half the feta. Fill pepper halves.",
+      "Bake at 190 C for 25 minutes, top with remaining feta and bake 5 minutes more."
+    ],
+    "tags": ["make-ahead", "meal-prep"]
+  },
+  {
+    "id": "rcp_0018",
+    "title": "Classic Chocolate Chip Cookies",
+    "cuisine": "american",
+    "meal_type": "dessert",
+    "servings": 24,
+    "prep_minutes": 15,
+    "cook_minutes": 12,
+    "ingredients": [
+      {"raw": "2 1/4 cups all-purpose flour", "name": "flour", "quantity": 2.25, "unit": "cup", "optional": false},
+      {"raw": "1 cup butter, softened", "name": "butter", "quantity": 1, "unit": "cup", "optional": false},
+      {"raw": "3/4 cup sugar", "name": "sugar", "quantity": 0.75, "unit": "cup", "optional": false},
+      {"raw": "2 eggs", "name": "egg", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "1 1/2 cups chocolate chips", "name": "chocolate chip", "quantity": 1.5, "unit": "cup", "optional": false},
+      {"raw": "1 tsp baking soda", "name": "baking soda", "quantity": 1, "unit": "tsp", "optional": false}
+    ],
+    "dietary_tags": ["vegetarian", "nut-free"],
+    "allergen_tags": ["wheat", "milk", "egg"],
+    "instructions": [
+      "Cream butter and sugar, then beat in eggs.",
+      "Stir in flour and baking soda, then fold in chocolate chips.",
+      "Drop spoonfuls onto a tray and bake at 180 C for 10 to 12 minutes."
+    ],
+    "tags": ["baking", "kid-friendly"]
+  },
+  {
+    "id": "rcp_0019",
+    "title": "Thai Green Curry Tofu",
+    "cuisine": "thai",
+    "meal_type": "dinner",
+    "servings": 3,
+    "prep_minutes": 15,
+    "cook_minutes": 20,
+    "ingredients": [
+      {"raw": "400 g firm tofu, cubed", "name": "tofu", "quantity": 400, "unit": "g", "optional": false},
+      {"raw": "1 can coconut milk", "name": "coconut milk", "quantity": 1, "unit": "can", "optional": false},
+      {"raw": "2 tbsp green curry paste", "name": "green curry paste", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "1 red bell pepper, sliced", "name": "bell pepper", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 zucchini, sliced", "name": "zucchini", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "1 tbsp tamari", "name": "tamari", "quantity": 1, "unit": "tbsp", "optional": false},
+      {"raw": "1 handful fresh basil", "name": "basil", "quantity": null, "unit": "handful", "optional": false}
+    ],
+    "dietary_tags": ["vegan", "vegetarian", "dairy-free", "egg-free"],
+    "allergen_tags": ["soy"],
+    "instructions": [
+      "Fry tofu in a little oil until golden. Set aside.",
+      "Fry curry paste 1 minute, add coconut milk and simmer. Add pepper and zucchini for 5 minutes.",
+      "Return tofu, add tamari and basil, and serve with rice."
+    ],
+    "tags": ["one-pot", "curry"]
+  },
+  {
+    "id": "rcp_0024",
+    "title": "Korean Tofu Bibimbap",
+    "cuisine": "korean",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "ingredients": [
+      {"raw": "2 cups cooked short-grain rice", "name": "rice", "quantity": 2, "unit": "cup", "optional": false},
+      {"raw": "200 g firm tofu, cubed", "name": "tofu", "quantity": 200, "unit": "g", "optional": false},
+      {"raw": "1 carrot, julienned", "name": "carrot", "quantity": 1, "unit": "piece", "optional": false},
+      {"raw": "150 g spinach", "name": "spinach", "quantity": 150, "unit": "g", "optional": false},
+      {"raw": "2 green onions, sliced", "name": "green onion", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "2 cloves garlic, minced", "name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+      {"raw": "2 tbsp soy sauce", "name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+      {"raw": "2 eggs", "name": "egg", "quantity": 2, "unit": "piece", "optional": false},
+      {"raw": "2 tbsp vegetable oil", "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "optional": false}
+    ],
+    "dietary_tags": ["dairy-free", "nut-free"],
+    "allergen_tags": [],
+    "instructions": [
+      "Pan-fry the tofu in 1 tbsp oil until golden, then toss with 1 tbsp of the soy sauce.",
+      "Quickly stir-fry the carrot, spinach and garlic separately with a little oil, seasoning each with soy sauce.",
+      "Fry the eggs sunny-side up, then serve over the rice with the vegetables, tofu and green onions."
+    ],
+    "tags": ["one-bowl", "high-protein"]
+  }
+]

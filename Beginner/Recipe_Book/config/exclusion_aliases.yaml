@@ -1,0 +1,15 @@
+# Exclusion alias groups (SPECIFICATION.md 5.3, FR-9).
+# Excluding a group name also excludes every member ingredient. Example: excluding "dairy" removes
+# recipes that contain milk, butter, cheese, and so on.
+# Members are normalized ingredient names (see config/ingredient_synonyms.yaml).
+# Allergen and category names (for example "tree-nut", "dairy") are also matched against the
+# recipe's allergen and contains tags, so a group name works even without a listed member.
+
+dairy: [milk, butter, cheese, yogurt, cream, ghee, feta, mozzarella, parmesan]
+egg: [egg, mayonnaise]
+gluten: [flour, pasta, noodle, bread, soy sauce]
+tree-nut: [almond, walnut, cashew, pecan, pistachio, hazelnut]
+peanut: [peanut butter, peanut]
+meat: [chicken, chicken thigh, chicken breast, beef, ground beef, pork, bacon]
+fish: [salmon, tilapia, cod, anchovy]
+shellfish: [shrimp, prawn, crab, lobster]

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Logs (not recorded in the repo)
+*.log
+
+# Secrets (.env.example is a committed template and must NOT be ignored)
+.env
+
+# Local data and indexes
+data/recipes/*
+!data/recipes/sample/
+data/index/
+data/*.db
+chroma_db/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,55 @@
+# Ingredient rules used by the tagger (recipe_rag/ingest/tagger.py), FR-6.
+#
+#   contains:  ingredient categories this ingredient belongs to. Stored on the recipe as derived
+#              "contains" tags (e.g. meat, dairy). Allowed values: see ALLOWED_CONTAINS in models.py.
+#   not:       dietary tags a recipe containing this ingredient cannot keep. A matching tag is removed.
+#   allergens: allergen tags this ingredient adds to the recipe.
+#
+# Keys are normalized ingredient names (after config/ingredient_synonyms.yaml and singularizing).
+# Safety rules:
+#   * Rules only REMOVE dietary tags and ADD allergen and category tags. A diet is never added
+#     from rules alone, so a wrong rule fails safe.
+#   * Explicit dietary tags in the source survive unless a rule contradicts them, so they can be
+#     stricter than the rules but never looser.
+#   * Unknown keys, diet names, categories and allergens stop the load with an error, so a typo
+#     cannot silently disable a rule. Unknown ingredients have no rule.
+
+ingredients:
+  # Meat and fish
+  chicken: {contains: [meat], not: [vegetarian, vegan, pescatarian]}
+  chicken thigh: {contains: [meat], not: [vegetarian, vegan, pescatarian]}
+  chicken breast: {contains: [meat], not: [vegetarian, vegan, pescatarian]}
+  beef: {contains: [meat], not: [vegetarian, vegan, pescatarian]}
+  ground beef: {contains: [meat], not: [vegetarian, vegan, pescatarian]}
+  pork: {contains: [meat], not: [vegetarian, vegan, pescatarian, halal, kosher]}
+  bacon: {contains: [meat], not: [vegetarian, vegan, pescatarian, halal, kosher]}
+  shrimp: {contains: [shellfish], not: [vegetarian, vegan], allergens: [shellfish]}
+  salmon: {contains: [fish], not: [vegetarian, vegan], allergens: [fish]}
+  tilapia: {contains: [fish], not: [vegetarian, vegan], allergens: [fish]}
+  cod: {contains: [fish], not: [vegetarian, vegan], allergens: [fish]}
+
+  # Eggs and dairy
+  egg: {contains: [egg], not: [vegan, egg-free], allergens: [egg]}
+  honey: {not: [vegan]}
+  milk: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  butter: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  cheese: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  feta: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  mozzarella: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  parmesan: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  cream: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+  yogurt: {contains: [dairy], not: [vegan, dairy-free], allergens: [milk]}
+
+  # Gluten (wheat)
+  flour: {contains: [gluten], not: [gluten-free], allergens: [wheat]}
+  pasta: {contains: [gluten], not: [gluten-free], allergens: [wheat]}
+  noodle: {contains: [gluten], not: [gluten-free], allergens: [wheat]}
+  soy sauce: {contains: [gluten, soy], not: [gluten-free, soy-free], allergens: [soy, wheat]}
+
+  # Soy
+  tofu: {contains: [soy], not: [soy-free], allergens: [soy]}
+  tamari: {contains: [soy], not: [soy-free], allergens: [soy, wheat]}
+
+  # Nuts and peanuts
+  almond: {contains: [tree-nut], not: [nut-free], allergens: [tree-nut]}
+  peanut butter: {contains: [peanut], not: [nut-free], allergens: [peanut]}

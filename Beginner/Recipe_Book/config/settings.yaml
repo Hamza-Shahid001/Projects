@@ -1,0 +1,25 @@
+# Recipe Book RAG settings. Values here can be overridden by environment variables (see .env.example).
+
+llm:
+  model: claude-haiku-5-5
+  max_output_tokens: 800
+  timeout_seconds: 30
+  max_retries: 2
+
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+
+retrieval:
+  top_k: 5
+  candidate_pool: 50        # max vector hits considered before final top_k
+  use_bm25: false           # enabled in M2
+  rrf_k: 60
+
+paths:
+  source_dir: data/recipes
+  index_dir: data/index
+  sqlite_path: data/index/recipes.db
+  chroma_dir: data/index/chroma
+
+conversation:
+  max_history_turns: 5
